@@ -1,0 +1,20 @@
+{
+  "name": "paver",
+  "package": "Paver",
+  "version": "1.0.0",
+  "title": "مكتبة paver — مكتبة paver للغة APL للغة APL",
+  "description": "مكتبة paver للغة APL. كلمات عربية للغة APL تلف حزمة paver.",
+  "entry": "paver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Paver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paver"
+}
