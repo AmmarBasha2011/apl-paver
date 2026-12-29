@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة paver للغة APL
 
 مكتبة paver للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `paver`.
